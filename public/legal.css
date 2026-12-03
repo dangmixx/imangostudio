@@ -45,6 +45,8 @@
 .legal-document {
     padding: clamp(1rem, 3.4vw, 2.6rem);
     line-height: 1.65;
+    /* Tables follow the width of this column, which the contents list beside it narrows. */
+    container-type: inline-size;
 }
 .legal-document h1 { font-size: clamp(1.8rem, 4vw, 2.75rem); }
 .legal-document h2 { margin-block: 1.7rem .45rem; font-size: clamp(1.15rem, 2vw, 1.4rem); scroll-margin-top: 1rem; }
@@ -60,15 +62,62 @@
 .legal-document .meta + .meta { margin-top: .25rem; }
 .legal-document header { margin-bottom: 1rem; }
 .legal-document footer { margin-top: 1.6rem; padding-top: .75rem; border-top: 1px solid var(--home-line); }
-.legal-document .wrap { overflow-x: auto; margin-block: .85rem; }
-.legal-document table { width: 100%; min-width: 29rem; border-collapse: collapse; font-size: .93rem; }
-.legal-document th, .legal-document td {
-    padding: .6rem .65rem;
+.legal-document .wrap {
+    overflow-x: auto;
+    margin-block: 1rem;
     border: 1px solid var(--home-line);
+    border-radius: 1rem;
+}
+/* The document lets long words break anywhere; in a table that squeezes columns until words split. */
+.legal-document table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .93rem;
+    line-height: 1.5;
+    overflow-wrap: normal;
+}
+.legal-document th, .legal-document td {
+    padding: .75rem .9rem;
+    border-top: 1px solid var(--home-line);
     text-align: start;
     vertical-align: top;
 }
-.legal-document th { background: var(--home-card-end); }
+.legal-document tr:first-child > * { border-top: 0; }
+.legal-document th {
+    background: var(--home-card-end);
+    font-size: .82rem;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+}
+.legal-document td:first-child { width: 24%; font-weight: 650; }
+.legal-document td:last-child:not(:first-child) { width: 32%; color: var(--home-muted); }
+/* File paths and other code may still break, so they never widen a column. */
+.legal-document td code { overflow-wrap: anywhere; }
+/* A narrow column (phones, or beside the contents list): each row becomes a small card, the first cell its
+   title; a cell's data-label names its column. */
+@container (max-width: 40rem) {
+    .legal-document .wrap { overflow: visible; border: 0; border-radius: 0; }
+    .legal-document table, .legal-document tbody, .legal-document tr, .legal-document td { display: block; width: auto; min-width: 0; }
+    .legal-document tr:has(> th) { display: none; }
+    .legal-document tr {
+        margin-block: .6rem;
+        padding: .75rem .9rem;
+        border: 1px solid var(--home-line);
+        border-radius: .9rem;
+    }
+    .legal-document td { padding: 0; border: 0; }
+    .legal-document td:first-child { width: auto; margin-bottom: .3rem; font-size: 1rem; }
+    .legal-document td:last-child:not(:first-child) { width: auto; margin-top: .45rem; }
+    .legal-document td[data-label]:not(:first-child)::before {
+        content: attr(data-label);
+        display: block;
+        color: var(--home-muted);
+        font-size: .74rem;
+        font-weight: 650;
+        letter-spacing: .03em;
+        text-transform: uppercase;
+    }
+}
 .legal-toc {
     position: sticky;
     top: 1rem;

@@ -67,12 +67,12 @@
 <h2>2. What the app accesses on your device</h2>
 <div class="wrap"><table>
 <tr><th>Access</th><th>Why</th><th>What happens to it</th></tr>
-<tr><td>Display over other apps</td><td>Draw the floating panel on top of other apps</td><td>Shown on screen only</td></tr>
-<tr><td>Usage access</td><td>Read which app is currently in the foreground, to show its name on the panel</td><td>Only the latest app is read; it is kept in memory and never saved or sent</td></tr>
-<tr><td>Screen capture (Android's screen-sharing dialog)</td><td>Take a screenshot when you tap the camera button, after you approve the system dialog</td><td>Saved as a PNG file in <code>Pictures/Screenshots/FloatingOverlay</code> on your device only</td></tr>
-<tr><td>Notifications</td><td>Show the notification Android requires while the panel or a capture session is running, with Hide / Settings / Turn off / Stop buttons</td><td>Local only</td></tr>
-<tr><td>Storage (Android 8–9 only)</td><td>Save screenshots to the Pictures folder</td><td>Local only</td></tr>
-<tr><td>Internet and advertising ID</td><td>Used only by the Google AdMob SDK to load the banner ad on the settings screen</td><td>Sent to Google to request and measure ads, see section 4</td></tr>
+<tr><td>Display over other apps</td><td data-label="Why">Draw the floating panel on top of other apps</td><td data-label="What happens to it">Shown on screen only</td></tr>
+<tr><td>Usage access</td><td data-label="Why">Read which app is currently in the foreground, to show its name on the panel</td><td data-label="What happens to it">Only the latest app is read; it is kept in memory and never saved or sent</td></tr>
+<tr><td>Screen capture (Android's screen-sharing dialog)</td><td data-label="Why">Take a screenshot when you tap the camera button, after you approve the system dialog</td><td data-label="What happens to it">Saved as a PNG file in <code>Pictures/Screenshots/FloatingOverlay</code> on your device only</td></tr>
+<tr><td>Notifications</td><td data-label="Why">Show the notification Android requires while the panel or a capture session is running, with Hide / Settings / Turn off / Stop buttons</td><td data-label="What happens to it">Local only</td></tr>
+<tr><td>Storage (Android 8–9 only)</td><td data-label="Why">Save screenshots to the Pictures folder</td><td data-label="What happens to it">Local only</td></tr>
+<tr><td>Internet and advertising ID</td><td data-label="Why">Used only by the Google AdMob SDK to load the banner ad on the settings screen</td><td data-label="What happens to it">Sent to Google to request and measure ads, see section 4</td></tr>
 </table></div>
 <p>You can turn off display over other apps, usage access, screen capture and notifications in Android settings at any time; the app keeps working with what is left (for example, without usage access the panel shows no app name).</p>
 
