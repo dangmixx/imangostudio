@@ -144,8 +144,13 @@ html { scroll-behavior: smooth; }
 
 /* Legal pages (privacy, terms) */
 .cast-legal { width: min(calc(100% - 2.5rem), 54rem); margin: clamp(1.4rem, 3vw, 2.6rem) auto clamp(2.5rem, 5vw, 4rem); }
-.cast-back { display: inline-flex; align-items: center; gap: .3rem; font-weight: 660; text-decoration: none; margin-bottom: 1.05rem; }
+.cast-legal-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .65rem 1rem; margin-bottom: 1.05rem; }
+.cast-back { display: inline-flex; align-items: center; gap: .3rem; font-weight: 660; text-decoration: none; }
 .cast-back:hover { text-decoration: underline; }
+.cast-tabs { display: inline-flex; gap: .25rem; padding: .25rem; background: var(--cast-panel); border: 1px solid var(--cast-line); border-radius: 999px; }
+.cast-tabs a, .cast-tabs span { padding: .3rem .9rem; border-radius: 999px; font-size: .92rem; font-weight: 640; text-decoration: none; color: var(--cast-ink); }
+.cast-tabs a:hover { background: var(--cast-sky); }
+.cast-tabs [aria-current] { background: var(--cast-link); color: var(--cast-panel); }
 .cast-doc {
     background: var(--cast-panel); border: 1px solid var(--cast-line); border-radius: 1.4rem;
     padding: clamp(1.45rem, 3.5vw, 2.85rem); box-shadow: 0 1rem 2rem var(--cast-shadow); overflow-wrap: anywhere;
