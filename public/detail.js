@@ -29,7 +29,8 @@ async function loadRelatedApps() {
     const home = new DOMParser().parseFromString(await response.text(), 'text/html');
     const items = [];
     for (const card of home.querySelectorAll('.app-card')) {
-        const href = new URL(card.querySelector('.card-link').getAttribute('href'), response.url);
+        const cardLink = card.querySelector('.card-link');
+        const href = new URL(cardLink.getAttribute('href'), response.url);
         if (href.pathname === location.pathname.replace(/index\.html$/, '')) continue;
 
         const item = document.createElement('li');
@@ -39,7 +40,7 @@ async function loadRelatedApps() {
         icon.loading = 'lazy';
         icon.src = new URL(card.querySelector('.app-icon').getAttribute('src'), response.url);
         link.href = href;
-        link.append(icon, card.querySelector('h3').textContent);
+        link.append(icon, cardLink.textContent);
         item.append(link);
         items.push(item);
     }

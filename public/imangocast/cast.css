@@ -142,6 +142,27 @@ html { scroll-behavior: smooth; }
 .cast-contact { padding: 2rem 0; overflow-wrap: anywhere; }
 .cast-footer { border-top: 1px solid var(--cast-line); padding: 1.3rem 1rem; display: flex; justify-content: center; flex-wrap: wrap; gap: .45rem 1.15rem; color: var(--cast-muted); font-size: .9rem; }
 
+/* Legal pages (privacy, terms) */
+.cast-legal { width: min(calc(100% - 2.5rem), 54rem); margin: clamp(1.4rem, 3vw, 2.6rem) auto clamp(2.5rem, 5vw, 4rem); }
+.cast-back { display: inline-flex; align-items: center; gap: .3rem; font-weight: 660; text-decoration: none; margin-bottom: 1.05rem; }
+.cast-back:hover { text-decoration: underline; }
+.cast-doc {
+    background: var(--cast-panel); border: 1px solid var(--cast-line); border-radius: 1.4rem;
+    padding: clamp(1.45rem, 3.5vw, 2.85rem); box-shadow: 0 1rem 2rem var(--cast-shadow); overflow-wrap: anywhere;
+}
+.cast-doc h1 { font-size: clamp(1.85rem, 3.4vw, 2.55rem); font-weight: 810; letter-spacing: -.045em; line-height: 1.08; }
+.cast-doc .cast-meta { color: var(--cast-muted); font-weight: 560; margin: .5rem 0 0; }
+.cast-doc h2 { font-size: clamp(1.18rem, 1.9vw, 1.48rem); font-weight: 760; letter-spacing: -.03em; margin: 1.85rem 0 .5rem; }
+.cast-doc p { margin: .55rem 0; }
+.cast-doc ul { margin: .55rem 0; padding-left: 1.3rem; }
+.cast-doc li { margin: .3rem 0; }
+.cast-doc code { background: var(--cast-sky); border-radius: .35rem; padding: .08em .4em; font-size: .92em; }
+.cast-doc .wrap { overflow-x: auto; }
+.cast-doc table { width: 100%; border-collapse: collapse; margin: .75rem 0; font-size: .96rem; }
+.cast-doc th, .cast-doc td { text-align: left; vertical-align: top; padding: .6rem .7rem; border: 1px solid var(--cast-line); }
+.cast-doc th { background: var(--cast-sky); font-weight: 720; }
+.cast-doc tbody tr:nth-child(even) td { background: var(--cast-bg); }
+
 @media (max-width: 68rem) {
     .cast-step { grid-template-columns: 1.8rem minmax(0, 1fr); }
     .cast-mini { display: none; }

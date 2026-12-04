@@ -15,7 +15,7 @@
             name="viewport"
             content="width=device-width, initial-scale=1"
         />
-        <title>iMango Studio</title>
+        <title>iMango Studio | Mobile Games and Apps</title>
         <link
             rel="icon"
             type="image/svg+xml"
@@ -23,8 +23,45 @@
         />
         <meta
             name="description"
-            content="iMango Studio is an independent studio creating mobile games and useful apps."
+            content="Explore iMango Studio's mobile games and apps, including cat puzzles, a multiplayer hotpot game, photo editing and a pregnancy and baby diary."
         />
+        <link rel="canonical" href="https://imangostudio.com/">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="iMango Studio">
+        <meta property="og:url" content="https://imangostudio.com/">
+        <meta property="og:title" content="iMango Studio | Mobile Games and Apps">
+        <meta property="og:description" content="Explore iMango Studio&#x27;s mobile games and apps, including cat puzzles, a multiplayer hotpot game, photo editing and a pregnancy and baby diary.">
+        <meta property="og:image" content="https://imangostudio.com/img/social.jpg">
+        <meta property="og:image:type" content="image/jpeg">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        <meta property="og:image:alt" content="iMango Studio and its cat mascot">
+        <meta name="twitter:card" content="summary_large_image">
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "Organization",
+                    "@id": "https://imangostudio.com/#organization",
+                    "name": "iMango Studio",
+                    "url": "https://imangostudio.com/",
+                    "logo": "https://imangostudio.com/favicon.svg",
+                    "email": "imangostudio.support@gmail.com"
+                },
+                {
+                    "@type": "WebSite",
+                    "@id": "https://imangostudio.com/#website",
+                    "name": "iMango Studio",
+                    "url": "https://imangostudio.com/",
+                    "inLanguage": "en",
+                    "publisher": {
+                        "@id": "https://imangostudio.com/#organization"
+                    }
+                }
+            ]
+        }
+        </script>
         <link rel="stylesheet" href="theme.css">
         <link rel="stylesheet" href="home.css">
         <script src="site-theme.js" defer></script>
@@ -62,7 +99,7 @@
                         <a class="hero-secondary" href="#about">About Us</a>
                     </div>
                 </div>
-                <img class="hero-mascot" src="img/home-mascot.webp" width="1000" height="633" alt="">
+                <img class="hero-mascot" fetchpriority="high" src="img/home-mascot.webp" width="1000" height="633" alt="">
             </section>
             <svg class="hero-wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true">
                 <path d="M0 32C180 -5 330 64 535 36S720 12 875 35s255 -43 565 -9v28H0z"/>
@@ -77,8 +114,8 @@
                 </div>
                 <div class="app-grid">
                     <article class="app-card" data-kind="game">
-                        <img class="app-icon" src="meow-paws/img/icon.png" width="76" height="76" decoding="async" alt="">
-                        <h3 id="meow-paws-title">Meow Paws</h3>
+                        <img class="app-icon" src="meow-paws/img/icon.webp" width="76" height="76" decoding="async" alt="">
+                        <h3><a class="card-link" href="meow-paws/">Meow Paws</a></h3>
                         <p class="app-category">Puzzle</p>
                         <ul class="platforms" aria-label="Platforms" role="list">
                             <li data-platform="android">
@@ -86,11 +123,10 @@
                                 <span class="visually-hidden">Android</span>
                             </li>
                         </ul>
-                        <a class="card-link" href="meow-paws/" aria-labelledby="meow-paws-title"></a>
                     </article>
                     <article class="app-card" data-kind="game">
-                        <img class="app-icon" src="fish-dash/img/icon.png" width="76" height="76" decoding="async" alt="">
-                        <h3 id="fish-dash-title">Fish Dash</h3>
+                        <img class="app-icon" src="fish-dash/img/icon.webp" width="76" height="76" decoding="async" alt="">
+                        <h3><a class="card-link" href="fish-dash/">Fish Dash</a></h3>
                         <p class="app-category">Arcade</p>
                         <ul class="platforms" aria-label="Platforms" role="list">
                             <li data-platform="android">
@@ -98,11 +134,10 @@
                                 <span class="visually-hidden">Android</span>
                             </li>
                         </ul>
-                        <a class="card-link" href="fish-dash/" aria-labelledby="fish-dash-title"></a>
                     </article>
                     <article class="app-card" data-kind="app">
-                        <img class="app-icon" src="pattern-quest/img/icon.png" width="76" height="76" decoding="async" alt="">
-                        <h3 id="pattern-quest-title">Pattern Quest</h3>
+                        <img class="app-icon" src="pattern-quest/img/icon.webp" width="76" height="76" decoding="async" alt="">
+                        <h3><a class="card-link" href="pattern-quest/">Pattern Quest</a></h3>
                         <p class="app-category">Education</p>
                         <ul class="platforms" aria-label="Platforms" role="list">
                             <li data-platform="android">
@@ -114,11 +149,10 @@
                                 <span class="visually-hidden">iOS</span>
                             </li>
                         </ul>
-                        <a class="card-link" href="pattern-quest/" aria-labelledby="pattern-quest-title"></a>
                     </article>
                     <article class="app-card" data-kind="game">
-                        <img class="app-icon" src="hotpot-party/img/icon.png" width="76" height="76" decoding="async" alt="">
-                        <h3 id="hotpot-party-title">Hotpot Party</h3>
+                        <img class="app-icon" src="hotpot-party/img/icon.webp" width="76" height="76" decoding="async" alt="">
+                        <h3><a class="card-link" href="hotpot-party/">Hotpot Party</a></h3>
                         <p class="app-category">Party</p>
                         <ul class="platforms" aria-label="Platforms" role="list">
                             <li data-platform="web">
@@ -130,11 +164,10 @@
                                 <span class="visually-hidden">Android</span>
                             </li>
                         </ul>
-                        <a class="card-link" href="hotpot-party/" aria-labelledby="hotpot-party-title"></a>
                     </article>
                     <article class="app-card" data-kind="app">
-                        <img class="app-icon" src="meow-widget/img/icon.png" width="76" height="76" decoding="async" alt="">
-                        <h3 id="meow-widget-title">Meow Widget</h3>
+                        <img class="app-icon" src="meow-widget/img/icon.webp" loading="lazy" width="76" height="76" decoding="async" alt="">
+                        <h3><a class="card-link" href="meow-widget/">Meow Widget</a></h3>
                         <p class="app-category">Virtual pet</p>
                         <ul class="platforms" aria-label="Platforms" role="list">
                             <li data-platform="android">
@@ -146,11 +179,10 @@
                                 <span class="visually-hidden">iOS</span>
                             </li>
                         </ul>
-                        <a class="card-link" href="meow-widget/" aria-labelledby="meow-widget-title"></a>
                     </article>
                     <article class="app-card" data-kind="app">
-                        <img class="app-icon" src="floating-overlay/img/icon.svg" width="76" height="76" decoding="async" alt="">
-                        <h3 id="floating-overlay-title">Floating Overlay</h3>
+                        <img class="app-icon" src="floating-overlay/img/icon.svg" loading="lazy" width="76" height="76" decoding="async" alt="">
+                        <h3><a class="card-link" href="floating-overlay/">Floating Overlay</a></h3>
                         <p class="app-category">Utility</p>
                         <ul class="platforms" aria-label="Platforms" role="list">
                             <li data-platform="android">
@@ -158,11 +190,10 @@
                                 <span class="visually-hidden">Android</span>
                             </li>
                         </ul>
-                        <a class="card-link" href="floating-overlay/" aria-labelledby="floating-overlay-title"></a>
                     </article>
                     <article class="app-card" data-kind="app">
-                        <img class="app-icon" src="manglo/img/icon.png" width="76" height="76" decoding="async" alt="">
-                        <h3 id="manglo-title">Manglo</h3>
+                        <img class="app-icon" src="manglo/img/icon.webp" loading="lazy" width="76" height="76" decoding="async" alt="">
+                        <h3><a class="card-link" href="manglo/">Manglo</a></h3>
                         <p class="app-category">Photo editor</p>
                         <ul class="platforms" aria-label="Platforms" role="list">
                             <li data-platform="android">
@@ -170,11 +201,10 @@
                                 <span class="visually-hidden">Android</span>
                             </li>
                         </ul>
-                        <a class="card-link" href="manglo/" aria-labelledby="manglo-title"></a>
                     </article>
                     <article class="app-card" data-kind="app">
-                        <img class="app-icon" src="baby-diary/img/icon.png" width="76" height="76" decoding="async" alt="">
-                        <h3 id="baby-diary-title">Baby Diary</h3>
+                        <img class="app-icon" src="baby-diary/img/icon.webp" loading="lazy" width="76" height="76" decoding="async" alt="">
+                        <h3><a class="card-link" href="baby-diary/">Baby Diary</a></h3>
                         <p class="app-category">Baby &amp; pregnancy</p>
                         <ul class="platforms" aria-label="Platforms" role="list">
                             <li data-platform="android">
@@ -186,11 +216,10 @@
                                 <span class="visually-hidden">iOS</span>
                             </li>
                         </ul>
-                        <a class="card-link" href="baby-diary/" aria-labelledby="baby-diary-title"></a>
                     </article>
                     <article class="app-card" data-kind="app">
-                        <img class="app-icon" src="level-compass/img/icon.png" width="76" height="76" decoding="async" alt="">
-                        <h3 id="level-compass-title">Level Compass</h3>
+                        <img class="app-icon" src="level-compass/img/icon.webp" loading="lazy" width="76" height="76" decoding="async" alt="">
+                        <h3><a class="card-link" href="level-compass/">Level Compass</a></h3>
                         <p class="app-category">Utility</p>
                         <ul class="platforms" aria-label="Platforms" role="list">
                             <li data-platform="android">
@@ -202,11 +231,10 @@
                                 <span class="visually-hidden">iOS</span>
                             </li>
                         </ul>
-                        <a class="card-link" href="level-compass/" aria-labelledby="level-compass-title"></a>
                     </article>
                     <article class="app-card" data-kind="app">
-                        <img class="app-icon" src="flash-pro/img/icon.png" width="76" height="76" decoding="async" alt="">
-                        <h3 id="flash-pro-title">Flash Pro</h3>
+                        <img class="app-icon" src="flash-pro/img/icon.webp" loading="lazy" width="76" height="76" decoding="async" alt="">
+                        <h3><a class="card-link" href="flash-pro/">Flash Pro</a></h3>
                         <p class="app-category">Utility</p>
                         <ul class="platforms" aria-label="Platforms" role="list">
                             <li data-platform="android">
@@ -214,13 +242,11 @@
                                 <span class="visually-hidden">Android</span>
                             </li>
                         </ul>
-                        <a class="card-link" href="flash-pro/" aria-labelledby="flash-pro-title"></a>
                     </article>
                     <article class="app-card" data-kind="app">
                         <img class="app-icon" src="imangocast/img/icon.webp" loading="lazy" width="76" height="76" decoding="async" alt="">
-                        <h3 id="imangocast-title">iMangoCast</h3>
+                        <h3><a class="card-link" href="imangocast/">iMangoCast</a></h3>
                         <p class="app-category">Screen sharing &amp; file transfer</p>
-                        <a class="card-link" href="imangocast/" aria-labelledby="imangocast-title"></a>
                     </article>
                 </div>
                 <div class="empty-state" hidden>
