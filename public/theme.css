@@ -107,3 +107,32 @@
 		--home-banner-wash: #221d3aeb;
 	}
 }
+
+/* iMangoCast marketing palette, scoped to the product landing page. */
+.cast {
+    --cast-bg: #f5f8fd;
+    --cast-panel: #ffffff;
+    --cast-ink: #0a1958;
+    --cast-muted: #3d5071;
+    --cast-link: #085bd8;
+    --cast-bright: #086af2;
+    --cast-line: #d5e3f4;
+    --cast-sky: #d9edff;
+    --cast-sky-bright: #78bdfb;
+    --cast-sky-deep: #549cf1;
+    --cast-wave: #a0cfff86;
+    --cast-highlight: #ffffffb8;
+    --cast-shadow: #2464bc18;
+    --cast-window-top: #007bcf;
+    --cast-window-bottom: #074ed4;
+    --cast-night: #141c2b;
+    --cast-night-top: #333e50;
+    --cast-aqua-light: #52dffa;
+    --cast-aqua: #1b98f2;
+    --cast-gold-light: #ffe87c;
+    --cast-gold: #f7bc24;
+    --cast-purple-light: #b0a5ff;
+    --cast-purple: #7256eb;
+    --cast-green-light: #89f5a2;
+    --cast-green: #27bb66;
+}
