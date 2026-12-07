@@ -1,11 +1,8 @@
 # iMango Studio site
 
-Site tĩnh trong `public/`, không build. Deploy 2 nơi từ cùng thư mục:
+Site tĩnh trong `public/`, không build. Deploy lên Firebase Hosting bằng `firebase deploy --only hosting --project imango-studio`. Gốc của site là `/`.
 
-- GitHub Pages (`.github/workflows/pages.yml`, tự chạy khi push `main`): https://dangmixx.github.io/imangostudio/ — gốc là `/imangostudio/`.
-- Firebase Hosting (`firebase deploy --only hosting`, project `imango-studio`): gốc là `/`.
-
-Vì 2 gốc khác nhau, **mọi link và file nội bộ dùng đường dẫn tương đối** (`../`, `img/icon.png`, `../../theme.css`), không bao giờ bắt đầu bằng `/`.
+**Mọi link và file nội bộ dùng đường dẫn tương đối** (`../`, `img/icon.png`, `../../theme.css`), không bao giờ bắt đầu bằng `/`.
 
 Toàn bộ nội dung trang bằng tiếng Anh.
 
@@ -42,7 +39,7 @@ Một bảng màu cho toàn site, lấy từ trang /floating-overlay/. Không d�
 | `--line` | `#d6e2f2` | `#2a3644` | viền, đường kẻ bảng |
 
 - Dark mode theo `prefers-color-scheme`; `data-theme="light"` / `"dark"` trên `<html>` ép theo ý. Cả hai đã nằm trong `theme.css`, trang không cần làm gì thêm.
-- Đổi màu thì chỉ sửa `theme.css`, rồi chép y hệt sang khối `:root` trong `404.html`. `404.html` là ngoại lệ duy nhất: nó được trả về ở mọi độ sâu và trên 2 gốc khác nhau nên không link `theme.css` được.
+- Đổi màu thì chỉ sửa `theme.css`, rồi chép y hệt sang khối `:root` trong `404.html`. `404.html` là ngoại lệ duy nhất vì có thể được trả về ở mọi độ sâu, nên đường dẫn tương đối đến `theme.css` không ổn định.
 - Badge Google Play dùng token riêng `--badge-bg` / `--badge-text` / `--badge-line` (đen như badge chính thức, giống nhau ở cả 2 theme). Logo Play là ảnh SVG nên có màu riêng.
 - Màu thương hiệu của từng app chỉ nằm trong ảnh (icon, feature graphic, ảnh chụp), không nằm trong CSS.
 
