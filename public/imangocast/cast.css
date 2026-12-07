@@ -63,13 +63,17 @@ html { scroll-behavior: smooth; }
 .cast-copy .cast-intro { max-width: 30rem; color: var(--cast-muted); font-size: clamp(1.05rem, 1.46vw, 1.32rem); line-height: 1.44; margin-top: 1rem; }
 .cast-hero-image { display: block; width: 111%; max-width: none; height: auto; margin: -3% -5% -4%; }
 .cast-download { margin-top: clamp(1.35rem, 2.6vw, 2.2rem); }
-.cast-downloads { display: flex; flex-wrap: wrap; gap: .75rem; }
+.cast-downloads {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 30rem; gap: .75rem;
+}
 .cast-badge {
-    display: flex; flex: 0 1 14.45rem; align-items: center; gap: .85rem;
+    display: flex; align-items: center; gap: .85rem;
     padding: .75rem .95rem; min-height: 4.4rem; border-radius: 1.25rem; color: var(--cast-panel);
     box-shadow: 0 .45rem 1.1rem var(--cast-shadow), inset 0 1px var(--cast-highlight);
 }
 .cast .cast-badge-desktop {
+    grid-column: 1 / -1; justify-content: center; text-align: center;
     background: linear-gradient(170deg, var(--cast-window-top), var(--cast-window-bottom));
     color: var(--cast-panel); text-decoration: none;
 }
@@ -194,7 +198,7 @@ html { scroll-behavior: smooth; }
     .cast-copy h1 { font-size: clamp(2.8rem, 12vw, 4.75rem); }
     .cast-tagline { font-size: clamp(1.55rem, 6.5vw, 2.05rem); }
     .cast-hero-image { width: 100%; margin: .85rem auto -1.5rem; }
-    .cast-downloads { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
+    .cast-downloads { gap: .55rem; }
     .cast-badge { min-height: 3.8rem; gap: .35rem; border-radius: .85rem; padding: .55rem .45rem; }
     .cast-badge img { width: 1.55rem; height: 1.55rem; }
     .cast-badge small { font-size: .72rem; }
@@ -209,6 +213,5 @@ html { scroll-behavior: smooth; }
 }
 @media (max-width: 20rem) {
     .cast-studio { display: none; }
-    .cast-downloads { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
