@@ -69,13 +69,15 @@ html { scroll-behavior: smooth; }
     padding: .75rem .95rem; min-height: 4.4rem; border-radius: 1.25rem; color: var(--cast-panel);
     box-shadow: 0 .45rem 1.1rem var(--cast-shadow), inset 0 1px var(--cast-highlight);
 }
-.cast-badge-windows { background: linear-gradient(170deg, var(--cast-window-top), var(--cast-window-bottom)); }
+.cast .cast-badge-desktop {
+    background: linear-gradient(170deg, var(--cast-window-top), var(--cast-window-bottom));
+    color: var(--cast-panel); text-decoration: none;
+}
+.cast-badge-desktop:hover strong { text-decoration: underline; }
 .cast-badge-ios { background: linear-gradient(165deg, var(--cast-night-top), var(--cast-night)); }
 .cast-badge small, .cast-badge strong { display: block; line-height: 1.16; }
 .cast-badge small { font-size: .875rem; font-weight: 520; }
 .cast-badge strong { font-size: 1.34rem; font-weight: 720; letter-spacing: -.035em; }
-.cast-windows { width: 2.15rem; height: 1.95rem; display: grid; grid-template: repeat(2, 1fr) / repeat(2, 1fr); gap: .12rem; transform: perspective(3rem) rotateY(-18deg); flex: none; }
-.cast-windows i { background: currentColor; }
 .cast-badge img { flex: none; }
 .cast-help-link { margin-top: .85rem; display: inline-block; font-size: .92rem; font-weight: 620; }
 
@@ -193,7 +195,7 @@ html { scroll-behavior: smooth; }
     .cast-hero-image { width: 100%; margin: .85rem auto -1.5rem; }
     .cast-downloads { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
     .cast-badge { min-height: 3.8rem; gap: .35rem; border-radius: .85rem; padding: .55rem .45rem; }
-    .cast-badge img, .cast-windows { width: 1.55rem; height: 1.55rem; }
+    .cast-badge img { width: 1.55rem; height: 1.55rem; }
     .cast-badge small { font-size: .72rem; }
     .cast-badge strong { font-size: clamp(.96rem, 4vw, 1.24rem); }
     .cast-features { padding: .9rem .3rem; border-radius: 1.3rem; }
