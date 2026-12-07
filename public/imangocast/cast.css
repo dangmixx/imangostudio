@@ -73,8 +73,9 @@ html { scroll-behavior: smooth; }
     background: linear-gradient(170deg, var(--cast-window-top), var(--cast-window-bottom));
     color: var(--cast-panel); text-decoration: none;
 }
-.cast-badge-desktop:hover strong { text-decoration: underline; }
-.cast-badge-ios { background: linear-gradient(165deg, var(--cast-night-top), var(--cast-night)); }
+.cast-badge:is(.cast-badge-desktop, .cast-badge-play):hover strong { text-decoration: underline; }
+.cast-badge-ios, .cast-badge-play { background: linear-gradient(165deg, var(--cast-night-top), var(--cast-night)); }
+.cast .cast-badge-play { color: var(--cast-panel); text-decoration: none; }
 .cast-badge small, .cast-badge strong { display: block; line-height: 1.16; }
 .cast-badge small { font-size: .875rem; font-weight: 520; }
 .cast-badge strong { font-size: 1.34rem; font-weight: 720; letter-spacing: -.035em; }
