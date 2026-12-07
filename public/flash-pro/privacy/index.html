@@ -14,8 +14,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flash Pro — Privacy Policy</title>
 <!-- Source of truth: this file. Published from the public repo dangmixx/imangostudio as
-     public/flash-pro/privacy/index.html. Keep it in step with the Data safety answers in the
-     Flash Pro repo whenever a permission, SDK or stored field is added or removed. -->
+     public/flash-pro/privacy/index.html. Keep it in step with the Google Play Data safety and
+     App Store App Privacy answers for Flash Pro (see docs/app-store-setup.md in the Flash Pro repo)
+     whenever a permission, SDK or stored field is added or removed. -->
 <link rel="stylesheet" href="../../theme.css">
 <link rel="stylesheet" href="../../home.css">
 <link rel="stylesheet" href="../../legal.css">
@@ -56,38 +57,58 @@
             <div class="legal-document" id="legal-content">
 <article id="en" lang="en">
 <h1>Flash Pro — Privacy Policy</h1>
-<p class="meta">iMango Studio · Effective date: 2026-12-04</p>
+<p class="meta">iMango Studio · Effective date: 2026-12-07</p>
 
-<p>Flash Pro ("the app") is an Android utility made by iMango Studio ("we"). It is a flashlight, a screen light, a strobe and SOS signal, and a scrolling LED banner. This policy explains what the app handles and why.</p>
+<p>Flash Pro ("the app") is a utility for Android and iOS (iPhone and iPad) made by iMango Studio ("we"). It is a flashlight, a screen light, a strobe and SOS signal, a scrolling LED banner and Flash Text, which shows short words one after another in big letters. This policy explains what the app handles and why. It applies to both versions; where they differ, the difference is noted.</p>
 
 <h2>1. Summary</h2>
-<p>We (iMango Studio) don't collect any personal data: there are no accounts, no servers of ours that receive data from the app, and the tools themselves work offline. The free version shows ads served by Google AdMob, and the AdMob SDK collects some device data to show ads, as described in section 4. Buying Flash Pro removes the ads. What you create in the app (your light settings and the text you type for the LED banner) stays on your phone. We don't sell any data.</p>
+<p>We (iMango Studio) don't collect any personal data: there are no accounts, no servers of ours that receive data from the app, and the tools themselves work offline. The free version shows ads served by Google AdMob, and the AdMob SDK collects some device data to show ads, as described in section 4. Buying Flash Pro removes the ads. What you create in the app (your light settings, the text you type and your saved presets) stays on your device. We don't sell any data, and the iOS version doesn't ask for permission to track you.</p>
 
 <h2>2. What the app accesses on your device</h2>
 <div class="wrap"><table>
 <tr><th>Access</th><th>Why</th><th>What happens to it</th></tr>
-<tr><td>Camera flash (torch)</td><td data-label="Why">Turn the camera flash on and off for the flashlight, strobe and SOS</td><td data-label="What happens to it">Controls the light only; the camera itself is not opened and no photo or video is taken</td></tr>
-<tr><td>Screen and brightness</td><td data-label="Why">Show the screen light, strobe and LED banner, and keep the screen on while a tool is running</td><td data-label="What happens to it">Shown on screen only</td></tr>
-<tr><td>Internet and advertising ID</td><td data-label="Why">Used by the Google AdMob SDK to load ads in the free version and to check your Flash Pro purchase with Google Play</td><td data-label="What happens to it">Sent to Google to request and measure ads, see section 4; billing is handled by Google Play, see section 5</td></tr>
+<tr><td>Camera flash (torch)</td><td data-label="Why">Turn the camera flash on and off and set its brightness for the flashlight, strobe and SOS</td><td data-label="What happens to it">Controls the light only; the camera itself is not opened and no photo or video is taken</td></tr>
+<tr><td>Screen and brightness</td><td data-label="Why">Show the screen light, strobe, LED banner and Flash Text, and keep the screen on while a tool is running</td><td data-label="What happens to it">Shown on screen only; brightness and screen timeout go back to normal when you leave the tool</td></tr>
+<tr><td>Internet and device identifiers</td><td data-label="Why">Used by the Google AdMob SDK to ask for your ad consent where required and to load ads in the free version, and by the app to check your Flash Pro purchase with Google Play or the App Store</td><td data-label="What happens to it">Sent to Google to request and measure ads, see section 4; purchases are handled by the store, see section 5</td></tr>
 </table></div>
-<p>Flash Pro does not use the microphone, contacts, precise location or files on your device.</p>
+<p>Flash Pro does not use the microphone, contacts, photos, precise location or files on your device.</p>
 
 <h2>3. Data stored on your device</h2>
-<p>Your settings (selected tool, screen-light color and brightness, flash rate and source, language) and up to three saved LED banner presets, including the text you type, are kept in the app's private storage on your phone. Uninstalling the app or clearing its data removes them.</p>
+<p>The following are kept in the app's private storage on your device:</p>
+<ul>
+<li>Your settings: theme, language, whether to keep the screen on and whether to ask before flashing</li>
+<li>Your LED banner draft and up to three saved presets, including the text you type and your colors</li>
+<li>Your Flash Text sequence: the words, colors and timing</li>
+<li>Custom gradients you save</li>
+</ul>
+<p>This data is not sent to us. Uninstalling the app or clearing its data removes it.</p>
 
 <h2>4. Advertising (Google AdMob)</h2>
 <p>The free version shows ads from Google AdMob, a third-party service run by Google, including a banner, an occasional full-screen ad when you return to the home screen, and an optional rewarded ad you can choose to watch. To serve, measure and personalize ads and to prevent fraud, the AdMob SDK may collect:</p>
 <ul>
-<li>Device identifiers, such as the Android advertising ID</li>
+<li>Device identifiers: the advertising ID on Android; on iOS, an identifier for apps from the same developer (IDFV), since the app doesn't request tracking permission and so can't access the advertising identifier (IDFA)</li>
 <li>Your IP address and the approximate location derived from it</li>
 <li>Ad interactions (for example, which ads were shown or tapped) and basic device and app information</li>
 <li>Diagnostics, such as ad performance and crash data from the SDK</li>
 </ul>
 <p>This data goes directly to Google, not to us, and is handled under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a>.</p>
-<p>To limit personalized ads, reset or delete your advertising ID in Android settings (Settings → Privacy → Ads, or Settings → Google → Ads, depending on your phone). You will still see ads, but they will be less tailored to you. If your phone is offline or no ad is available, no ad is shown. Buying Flash Pro removes the ads.</p>
 
-<h2>5. Purchases (Google Play Billing)</h2>
-<p>Flash Pro is sold as a one-time purchase or a monthly subscription through Google Play Billing. Google processes the payment; we don't receive your payment card details. The app checks with Google Play whether your purchase is active so it can remove the ads and unlock the paid tools, and lets you restore a purchase on a device signed in to the same Google account. Subscriptions are managed in the Google Play Store.</p>
+<h3>Your consent choices</h3>
+<p>If you are in a region where consent is required, such as the European Economic Area, the United Kingdom or Switzerland, the app shows Google's consent form before any ad is loaded. You can accept, refuse or choose which purposes to allow. To change your choice later, open <strong>Settings → Ad privacy options</strong> in the app. If you refuse, you may still see limited or non-personalized ads.</p>
+
+<h3>Limiting personalized ads</h3>
+<ul>
+<li>Android: reset or delete your advertising ID (Settings → Privacy → Ads, or Settings → Google → Ads, depending on your phone).</li>
+<li>iOS: Flash Pro doesn't ask to track you. You can also turn off Personalized Ads from Apple in Settings → Privacy &amp; Security → Apple Advertising, and keep "Allow Apps to Request to Track" off in Settings → Privacy &amp; Security → Tracking.</li>
+</ul>
+<p>You will still see ads, but they will be less tailored to you. If your device is offline or no ad is available, no ad is shown. Buying Flash Pro removes the ads.</p>
+
+<h2>5. Purchases</h2>
+<p>Flash Pro is sold as a one-time purchase or a monthly subscription through the store you installed the app from. The store processes the payment; we don't receive your payment card details. The app checks with the store whether your purchase is active so it can remove the ads and unlock the paid features.</p>
+<ul>
+<li>Android: purchases go through Google Play Billing. Restore a purchase on a device signed in to the same Google account. Manage or cancel subscriptions in the Google Play Store.</li>
+<li>iOS: purchases go through the App Store. Tap <strong>Restore purchases</strong> in the app on a device signed in to the same Apple Account. Manage or cancel subscriptions in your Apple Account settings. A subscription renews automatically unless you cancel it at least 24 hours before the end of the current period.</li>
+</ul>
 
 <h2>6. This website</h2>
 <p>The iMango Studio website uses Google Analytics. The studio's <a href="../../privacy/">website privacy policy</a> explains how that works.</p>
