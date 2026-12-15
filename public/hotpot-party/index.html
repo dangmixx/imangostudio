@@ -12,18 +12,18 @@
   gtag('config', 'G-159BYFM0MK', { content_group: 'hotpot-party' });
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a.store-badge');
-    if (a) gtag('event', 'store_click', { app: 'hotpot-party', link_type: a.href.indexOf('/apps/testing/') > -1 ? 'test' : 'public' });
+    if (a) gtag('event', 'store_click', { app: 'hotpot-party', link_type: a.href.indexOf('/apps/testing/') > -1 ? 'test' : 'public', store: a.href.indexOf('apps.apple.com') > -1 ? 'app_store' : 'google_play' });
   });
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hotpot Party | Online Multiplayer Hotpot Game | iMango Studio</title>
-<meta name="description" content="Make a table, share a code and cook together in Hotpot Party, a multiplayer game you can play on the web or on Android.">
+<meta name="description" content="Make a table, share a code and cook together in Hotpot Party, a multiplayer game you can play on the web, Android or iOS.">
 <link rel="canonical" href="https://imangostudio.com/hotpot-party/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="iMango Studio">
 <meta property="og:url" content="https://imangostudio.com/hotpot-party/">
 <meta property="og:title" content="Hotpot Party | Online Multiplayer Hotpot Game | iMango Studio">
-<meta property="og:description" content="Make a table, share a code and cook together in Hotpot Party, a multiplayer game you can play on the web or on Android.">
+<meta property="og:description" content="Make a table, share a code and cook together in Hotpot Party, a multiplayer game you can play on the web, Android or iOS.">
 <meta property="og:image" content="https://imangostudio.com/hotpot-party/img/social.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -37,17 +37,19 @@
     "@id": "https://imangostudio.com/hotpot-party/#app",
     "name": "Hotpot Party",
     "url": "https://imangostudio.com/hotpot-party/",
-    "description": "Make a table, share a code and cook together in Hotpot Party, a multiplayer game you can play on the web or on Android.",
+    "description": "Make a table, share a code and cook together in Hotpot Party, a multiplayer game you can play on the web, Android or iOS.",
     "applicationCategory": "GameApplication",
     "operatingSystem": [
-        "Android"
+        "Android",
+        "iOS"
     ],
     "image": "https://imangostudio.com/hotpot-party/img/social.jpg",
     "publisher": {
         "@id": "https://imangostudio.com/#organization"
     },
     "installUrl": [
-        "https://play.google.com/store/apps/details?id=com.imangostudio.hotpotparty"
+        "https://play.google.com/store/apps/details?id=com.imangostudio.hotpotparty",
+        "https://apps.apple.com/app/id6830722029"
     ],
     "runtimePlatform": "Web browser",
     "sameAs": "https://hotpot-party-g4.web.app/"
@@ -100,11 +102,12 @@
                                 <li>Party</li>
                             <li data-platform="web"><svg aria-hidden="true"><use href="../img/home-platforms.svg#web"></use></svg> Web</li>
                             <li data-platform="android"><svg aria-hidden="true"><use href="../img/home-platforms.svg#android"></use></svg> Android</li>
+                            <li data-platform="ios"><svg aria-hidden="true"><use href="../img/home-platforms.svg#ios"></use></svg> iOS</li>
                             </ul>
                             <div class="detail-store-links">
                                 <a class="btn primary" href="https://hotpot-party-g4.web.app/">Play on the web</a>
                                 <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.imangostudio.hotpotparty&amp;referrer=utm_source%3Dimangostudio%26utm_medium%3Dwebsite%26utm_campaign%3Dhotpot-party"><img src="../img/google-play.svg" alt=""><span><small>Get it on</small><strong>Google Play</strong></span></a>
-			<span class="store-badge soon" aria-label="App Store, coming soon"><img src="../img/app-store.svg" alt=""><span><small>Coming soon on</small><strong>App Store</strong></span></span>
+                                <a class="store-badge" href="https://apps.apple.com/app/id6830722029"><img src="../img/app-store.svg" alt=""><span><small>Download on the</small><strong>App Store</strong></span></a>
                             </div>
                         </div>
                     </div>
@@ -145,7 +148,7 @@
                 <h2 id="info-title">App Information</h2>
                 <dl>
                     <div><dt>Category</dt><dd>Party</dd></div>
-                    <div><dt>Platforms</dt><dd>Web, Android</dd></div>
+                    <div><dt>Platforms</dt><dd>Web, Android, iOS</dd></div>
                 </dl>
                 <h2>Links</h2>
                 <ul>
