@@ -13,7 +13,7 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>iMangoScan — Privacy Policy</title>
-<meta name="description" content="How iMangoScan handles scans, PDF files, text recognition, ads, usage statistics, sharing and deletion on Android and iOS.">
+<meta name="description" content="How iMangoScan handles scans, PDF and Word files, text recognition, ID copies, ads, Pro subscriptions, usage statistics, sharing and deletion on Android and iOS.">
 <link rel="canonical" href="https://imangostudio.com/imangoscan/privacy/">
 <link rel="icon" href="../img/icon.webp" type="image/webp">
 <!-- Based on imango-scan/docs/store/en/privacy.md. Keep this page in sync with
@@ -51,56 +51,70 @@
             <a class="back" href="../">← iMangoScan</a>
             <div class="legal-tabs">
                 <span aria-current="page">Privacy Policy</span>
-                <a href="../../terms/">Terms of Service</a>
+                <a href="../terms/">Terms of Service</a>
             </div>
         </nav>
         <div class="legal-layout">
             <div class="legal-document" id="legal-content">
 <article id="en" lang="en">
 <h1>iMangoScan — Privacy Policy</h1>
-<p class="meta">iMango Studio · Effective date: 2026-12-15</p>
+<p class="meta">iMango Studio · Effective date: 2026-12-16</p>
 <h2>1. Summary</h2>
-<p>This policy covers the iMangoScan mobile app for Android and iOS. Your documents stay on your phone: scanning, editing, text recognition and PDF creation run on your device, and page images, titles, file names and recognized text are never uploaded to us. The app has no accounts and no servers of ours. It uses Google services for scanning and text recognition on Android (section 3), Google AdMob for banner ads (section 5) and Google Analytics for Firebase for anonymous usage statistics (section 6). You can limit ads and statistics, see section 7. We don't sell any data.</p>
+<p>This policy covers the iMangoScan mobile app for Android and iOS. Your documents stay on your phone: scanning, editing, text recognition and PDF, Word and ID-copy creation run on your device, and page images, titles, file names and recognized text are never uploaded to us. The app has no accounts and no servers of ours. It uses Google services for scanning and text recognition on Android (section 3), Google AdMob for banner and rewarded ads (section 6), Google Analytics for Firebase for anonymous usage statistics (section 8), and Google Play or the App Store for iMangoScan Pro subscriptions (section 7). You can limit ads and statistics, see section 9. We don't sell any data.</p>
 <h2>2. Your documents</h2>
 <p>Use the camera to scan a page or choose images and PDFs to import. You can decline camera access and still import files. If you choose an image stored in the cloud, your photo provider may download it to your device.</p>
-<p>iMangoScan keeps draft pages, PDFs, thumbnails and document details such as titles, folder names, page counts and modification dates in private app storage. It also saves your display, scan and export preferences on your device. Automatic cropping and the enhance filter run on your device and can be undone with Reset.</p>
+<p>iMangoScan keeps draft pages, PDFs, thumbnails and document details such as titles, folder names, page counts and modification dates in private app storage. It also saves your display, scan, export and language preferences on your device. Automatic cropping and the enhance filter run on your device and can be undone with Reset.</p>
 <h2>3. Scanning and text recognition</h2>
-<p>Text recognition (OCR) runs on your device for the pages you select. You can review and edit the text before copying or sharing it. The app does not keep a separate record of the recognized text.</p>
-<p>On Android, iMangoScan uses Google ML Kit for automatic scanning and text recognition. Google Play services may download scanner components. The app includes the text recognition model.</p>
+<p>Text recognition (OCR) runs on your device for the pages you select, in the writing system you choose: Latin (for example English, Vietnamese or Portuguese), Chinese, Japanese or Korean. You can review and edit the text before copying or sharing it. The app does not keep a separate record of the recognized text.</p>
+<p>With Pro or a free try, you can share the recognized text as a searchable PDF (the scanned pages with the text hidden underneath) or as a Word (DOCX) file. Both files are created on your device and only leave it when you share them.</p>
+<p>On Android, iMangoScan uses Google ML Kit for automatic scanning and text recognition. The app includes the Latin text recognition model. Google Play services may download the scanner components and the Chinese, Japanese and Korean recognition models the first time you use them.</p>
 <p>Google ML Kit collects technical data for diagnostics and usage analysis. This can include device and app information, device or installation identifiers, performance, image dimensions and format, input and output sizes, feature usage and error codes. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s ML Kit data disclosure</a> for details.</p>
 <p>On iOS, iMangoScan uses Apple’s VisionKit for scanning and Vision for text recognition.</p>
 <h2>4. Signatures, watermarks and passwords</h2>
-<p>When you draw a signature or add a watermark, the app saves a new copy and leaves the original file unchanged. A drawn signature appears as an image on the page.</p>
+<p>When you draw a signature or add a text or logo watermark, the app saves a new copy and leaves the original file unchanged. A drawn signature appears as an image on the page; it is not a certified digital signature. A logo you choose is copied into the app only to place it on your pages.</p>
 <p>When you protect a PDF, iMangoScan uses the password on your device to encrypt the copy you share. The app does not save, log or send the password. We cannot recover it for you.</p>
-<h2>5. Advertising (Google AdMob)</h2>
-<p>A banner ad is shown at the bottom of the Home, Files, Tools, Settings and Scan screens. Ads are served by Google AdMob, a third-party service run by Google. To serve, measure and personalize ads and to prevent fraud, the AdMob SDK may collect:</p>
+<h2>5. ID card and passport copies</h2>
+<p>The ID tool places photos of an ID card (front and back) or a passport photo page on one PDF page at real size. iMangoScan does not read, recognize, extract or store any information from the document: there is no text recognition on these photos.</p>
+<p>While the ID screen is open, the photos are kept only in a private temporary folder on your device. They are deleted when you save the PDF, when you leave the screen, or, if the app was closed unexpectedly, the next time it starts. The saved PDF is kept in your library like any other document until you delete it.</p>
+<h2>6. Advertising (Google AdMob)</h2>
+<p>Without Pro, a banner ad is shown at the bottom of the Home, Files, Tools, Settings and Scan screens. If you choose to try a Pro feature for free, a rewarded video ad is shown first (see section 7). Ads are served by Google AdMob, a third-party service run by Google. To serve, measure and personalize ads and to prevent fraud, the AdMob SDK may collect:</p>
 <ul>
 <li>Device identifiers, such as the Android advertising ID. iMangoScan does not ask for tracking permission on iOS, so the iOS advertising identifier is not shared.</li>
 <li>Your IP address and the approximate location derived from it</li>
-<li>Ad interactions (for example, whether an ad was shown or tapped) and basic device and app information</li>
+<li>Ad interactions (for example, whether an ad was shown, watched to the end or tapped) and basic device and app information</li>
 </ul>
-<p>Ads never receive your documents or anything in them. This data goes directly to Google, not to us, and is handled under <a href="https://policies.google.com/privacy" rel="noopener">Google’s Privacy Policy</a>. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a>. If your phone is offline or no ad is available, no ad is shown.</p>
-<h2>6. Usage statistics (Google Analytics for Firebase)</h2>
+<p>Ads never receive your documents or anything in them. This data goes directly to Google, not to us, and is handled under <a href="https://policies.google.com/privacy" rel="noopener">Google’s Privacy Policy</a>. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a>. If your phone is offline or no ad is available, no ad is shown. iMangoScan Pro shows no ads.</p>
+<h2>7. iMangoScan Pro and free tries</h2>
+<p>iMangoScan Pro is an optional monthly or yearly subscription that unlocks signatures, watermarks, password-protected copies, searchable PDF and Word export, ID copies, and removes ads. It is sold through Google Play Billing on Android and the App Store on iPhone and iPad.</p>
+<ul>
+<li><strong>Payments.</strong> Google or Apple handles the payment with the account signed in on your device and keeps your purchase records under its own privacy policy (<a href="https://policies.google.com/privacy" rel="noopener">Google</a>, <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a>). We never receive your name, email address, card or other payment details.</li>
+<li><strong>Checking your subscription.</strong> Each time the app starts, it asks Google Play or the App Store, on your device, which iMangoScan subscriptions are active for that account. iMangoScan keeps only a single on/off flag on your device so Pro also works offline. We have no server that receives or stores your purchases.</li>
+<li><strong>Free tries.</strong> Without Pro, you can try Pro features up to 5 times in all. Each try is unlocked by watching a rewarded ad. The number of tries used is kept only on your device.</li>
+</ul>
+<p>Subscription terms, renewal and cancellation are described in the <a href="../terms/">Terms of Service</a>.</p>
+<h2>8. Usage statistics (Google Analytics for Firebase)</h2>
 <p>To see which features are used and make the app better, the app sends anonymous usage statistics to Google Analytics for Firebase:</p>
 <ul>
-<li>App events: which main screen was opened; pages were added (whether from the scanner, camera or photos, and how many); a document was saved (page count, paper size and quality); a file was shared (format only); a PDF tool was used (tool name only); a setting was changed (setting name and new value); Rate or Share app was tapped</li>
+<li>App events: which main screen was opened; pages were added (whether from the scanner, camera or photos, and how many); a document was saved (page count, paper size and quality); a file was shared (format only); a PDF tool was used (tool name only); a setting was changed (setting name and new value); Rate or Share app was tapped; a Pro purchase was started and Pro was unlocked (plan, and whether it was restored); a free Pro try was earned (number of tries used so far)</li>
 <li>Information Firebase collects on its own: an app instance ID, your device’s advertising ID when your ad consent allows it, device model, operating system, language, app version, approximate location (country / city) derived from your IP address, and when and how long the app is opened</li>
 </ul>
-<p>Document titles, file names, page images, recognized text and passwords are never part of these statistics. We see them only as totals in Google Analytics; they are not linked to your name or to any account. Google keeps them for up to 14 months. See <a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a>.</p>
-<h2>7. Your choices</h2>
+<p>Document titles, file names, page images, recognized text, ID documents, logos, signatures and passwords are never part of these statistics. We see them only as totals in Google Analytics; they are not linked to your name, to your store account or to any purchase receipt. Google keeps them for up to 14 months. See <a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a>.</p>
+<h2>9. Your choices</h2>
 <ul>
 <li>In the European Economic Area, the UK and Switzerland, the app asks for your consent with Google’s consent form before any ad or statistic. Your answers apply to both: without consent to store information on your device, no statistics are stored and ads are not personalized. You can change your answers at any time in <strong>Settings → Ad and data privacy choices</strong>.</li>
 <li>Resetting or deleting your advertising ID in Android settings (Settings → Privacy → Ads, or Settings → Google → Ads, depending on your phone) also applies to ads and statistics.</li>
-<li>To ask us to delete data, email us at the address below. Statistics are not linked to a person, and Google deletes them after 14 months.</li>
+<li>You don’t have to watch rewarded ads: they are shown only when you choose a free try.</li>
+<li>Manage or cancel a subscription in Google Play (Payments &amp; subscriptions → Subscriptions) or in your Apple Account settings (Settings → your name → Subscriptions), or from <strong>Settings → iMangoScan Pro → Manage subscription</strong> in the app.</li>
+<li>To ask us to delete data, email us at the address below. Statistics are not linked to a person, and Google deletes them after 14 months. Purchase records are held by Google or Apple; ask them to delete or export them.</li>
 </ul>
-<h2>8. Sharing and deleting files</h2>
+<h2>10. Sharing and deleting files</h2>
 <p>When you share a file or text, the receiving app may keep its own copy under its privacy policy. To remove a document from iMangoScan, delete it in Files. To discard a page from an unfinished scan, remove it from the draft. These actions leave the originals in your photo library and any copies you have shared untouched.</p>
-<p>At startup, iMangoScan checks for temporary scan and sharing files older than one hour and tries to delete them. To remove temporary copies manually, choose <strong>Settings → Clear cache</strong>. Your operating system and third-party services manage their own temporary files separately.</p>
-<h2>9. Children</h2>
+<p>At startup, iMangoScan checks for temporary scan and sharing files older than one hour and tries to delete them, and removes any leftover ID photos. To remove temporary copies manually, choose <strong>Settings → Clear cache</strong>. Uninstalling the app deletes your documents, the Pro flag and the free-try count from your device; it does not cancel a subscription. Your operating system and third-party services manage their own temporary files separately.</p>
+<h2>11. Children</h2>
 <p>iMangoScan is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
-<h2>10. Changes</h2>
+<h2>12. Changes</h2>
 <p>If this policy changes, we will update this page and its effective date.</p>
-<h2>11. Contact</h2>
+<h2>13. Contact</h2>
 <p>For questions about this policy, contact iMango Studio at <a href="mailto:imangostudio.support@gmail.com">imangostudio.support<wbr>@gmail.com</a>. The <a href="../../privacy/">website privacy policy</a> covers visits to this site.</p>
 </article>
             </div>
